@@ -88,6 +88,11 @@ SCENARIOS = [
     "Dry mouth",
 ]
 
+MOCK_SAMPLE_ADDRESSES = (
+    "123 Demo Lane, Sample City",
+    "456 Mock Road, Example Town",
+)
+
 st.markdown(
     """
     <style>
@@ -145,22 +150,245 @@ st.markdown(
 )
 
 @st.dialog("Mock customer support chat", width="large")
-def show_support_dialog(scenario: str, summary: str) -> None:
-    st.markdown("### Customer support")
-    st.info("Simulated status: waiting for a customer-service representative.")
-    st.caption(
-        "Demo only — no live agent will join, and no real chat is being started."
+def show_support_dialog(
+    scenario: str,
+    summary: str,
+    last_answer: str,
+) -> None:
+    suggested_products = _products_mentioned_in_answer(last_answer)
+
+    messages_key = f"support_messages_{scenario}"
+    source_answer_key = f"support_source_answer_{scenario}"
+    prompt_key = f"support_prompt_{scenario}"
+    pending_prompt_key = f"support_pending_prompt_{scenario}"
+    retailer_key = f"support_retailer_{scenario}"
+    sample_address_key = f"support_sample_address_{scenario}"
+    sample_result_key = f"support_sample_result_{scenario}"
+
+    if (
+        messages_key not in st.session_state
+        or st.session_state.get(source_answer_key) != last_answer
+    ):
+        if suggested_products:
+            product_list = "\n".join(
+                f"- **{product['name']}** ({product['classification']})"
+                for product in suggested_products
+            )
+            product_intro = (
+                f"Your latest assistant answer for **{scenario}** mentioned "
+                "these fictional "
+                f"catalog products:\n\n{product_list}"
+            )
+        else:
+            product_intro = (
+                f"Your latest assistant answer for **{scenario}** didn't "
+                "mention a specific "
+                "catalog product. You can still ask me about the fictional "
+                "catalog."
+            )
+
+        st.session_state[messages_key] = [
+            {
+                "role": "assistant",
+                "content": (
+                    f"Hi, I'm Maya, your fictional support guide.\n\n"
+                    f"{product_intro}\n\n"
+                    "Would you like to hear about one, request a mock retailer "
+                    "connection, or ask me something else? This is a demo, "
+                    "not a product recommendation."
+                ),
+            }
+        ]
+        st.session_state[source_answer_key] = last_answer
+
+    avatar_col, intro_col = st.columns([1, 4], vertical_alignment="center")
+    with avatar_col:
+        st.markdown(
+            """
+            <style>
+            .support-avatar {
+                display: flex;
+                justify-content: center;
+                width: 100%;
+            }
+            .support-avatar svg {
+                width: 112px;
+                height: 128px;
+            }
+            .support-avatar .avatar-bob {
+                transform-origin: 60px 112px;
+                animation: support-bob 2.8s ease-in-out infinite;
+            }
+            .support-avatar .avatar-wave {
+                transform-origin: 79px 87px;
+                animation: support-wave 2.8s ease-in-out infinite;
+            }
+            @keyframes support-bob {
+                0%, 100% { transform: translateY(0); }
+                50% { transform: translateY(-4px); }
+            }
+            @keyframes support-wave {
+                0%, 18%, 100% { transform: rotate(0); }
+                8%, 14% { transform: rotate(-12deg); }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                .support-avatar .avatar-bob,
+                .support-avatar .avatar-wave {
+                    animation: none;
+                }
+            }
+            </style>
+            <div class="support-avatar" role="img"
+                 aria-label="Animated illustration of Maya, a fictional woman customer support representative">
+              <svg viewBox="0 0 120 136" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="68" r="58" fill="#e2f4f0"/>
+                <g class="avatar-bob">
+                  <path d="M22 133c2-25 16-37 38-37s36 12 38 37" fill="#087f78"/>
+                  <path d="M43 48c-9 4-13 13-13 29v23c0 8-5 13-10 18 13 3 21-4 23-13z" fill="#493346"/>
+                  <path d="M77 48c9 4 13 13 13 29v23c0 8 5 13 10 18-13 3-21-4-23-13z" fill="#493346"/>
+                  <path d="M51 79h18v23H51z" fill="#f3bd9f"/>
+                  <ellipse cx="60" cy="59" rx="23" ry="28" fill="#f6c6a9"/>
+                  <path d="M37 59c-2-26 10-38 27-36 17 2 24 13 20 34-4-4-6-10-6-16-9 8-22 11-40 10z" fill="#493346"/>
+                  <path d="M45 62c3-2 6-2 9 0m12 0c3-2 6-2 9 0" fill="none" stroke="#493346" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M56 75c3 3 7 3 10 0" fill="none" stroke="#a95758" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M60 99l-9 12 9 7 9-7z" fill="#fff"/>
+                  <g class="avatar-wave">
+                    <path d="M78 104c5-12 9-19 13-26l9 5-10 27-12 8z" fill="#087f78"/>
+                    <circle cx="96" cy="76" r="6" fill="#f6c6a9"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+    with intro_col:
+        st.markdown("### Maya · fictional support guide")
+        st.caption(
+            "Animated demo character — no live representative, retailer, or "
+            "sample fulfillment is involved."
+        )
+
+    st.info(
+        "Maya is our customer support representative."
     )
 
-    with st.chat_message("assistant"):
-        st.write(
-            "Welcome to BobDentalDemo mock support. "
-            f"I see your selected scenario is **{scenario}**."
+    pending_prompt = st.session_state.pop(pending_prompt_key, None)
+    if pending_prompt:
+        st.session_state[messages_key].append(
+            {"role": "user", "content": pending_prompt}
         )
-        st.write("A fictional representative will be available shortly.")
+        with st.spinner("Maya is checking the fictional catalog…"):
+            answer = answer_question(pending_prompt, scenario=scenario)
+        st.session_state[messages_key].append(
+            {"role": "assistant", "content": answer}
+        )
 
+    chat_history = st.container(height=320)
+    with chat_history:
+        for message in st.session_state[messages_key]:
+            with st.chat_message(message["role"]):
+                if message["role"] == "assistant":
+                    st.markdown(link_product_names(message["content"], products))
+                else:
+                    st.write(message["content"])
+
+    with st.form(f"support_chat_form_{scenario}"):
+        st.text_input(
+            "Message Maya",
+            key=prompt_key,
+            placeholder="Ask about a fictional catalog product…",
+            help=(
+                "Replies use Gemini and the fictional catalog. Don't include "
+                "real addresses or personal information in your message."
+            ),
+        )
+        st.form_submit_button(
+            "Send message",
+            on_click=_queue_support_message,
+            args=(prompt_key, pending_prompt_key),
+        )
+
+    st.divider()
+    retailer_col, sample_col = st.columns(2)
+    with retailer_col:
+        st.markdown("**Mock retailer connection**")
+        st.caption("Simulates a referral; it does not contact a retailer.")
+        if st.button("Prepare mock retailer connection", key=retailer_key):
+            st.session_state[f"{retailer_key}_ready"] = True
+        if st.session_state.get(f"{retailer_key}_ready"):
+            st.success(
+                "Mock retailer connection prepared. No retailer was contacted."
+            )
+
+    with sample_col:
+        st.markdown("**Free sample request · demo only**")
+        st.caption(
+            "Choose a preset fictional address. Real addresses cannot be "
+            "entered; the selection is cleared and never sent to a retailer "
+            "or external API."
+        )
+        with st.form(f"support_sample_form_{scenario}"):
+            st.selectbox(
+                "Where should Maya send the mock samples?",
+                ["", *MOCK_SAMPLE_ADDRESSES],
+                format_func=lambda address: (
+                    address or "Choose a fictional demo address"
+                ),
+                key=sample_address_key,
+            )
+            st.form_submit_button(
+                "Request mock samples",
+                on_click=_confirm_mock_sample_request,
+                args=(sample_address_key, sample_result_key),
+            )
+        if sample_result_key in st.session_state:
+            if st.session_state[sample_result_key]:
+                st.success(
+                    "Mock sample request noted. The selection was cleared and "
+                    "not added to chat, logs, handoff requests, or external "
+                    "services."
+                )
+            else:
+                st.warning(
+                    "Choose a fictional demo address to try the mock request."
+                )
+
+    st.divider()
+    st.caption(
+        "Prepare a separate mock customer-service handoff using the original "
+        "assistant conversation:"
+    )
     if st.button("Prepare mock support handoff", key="confirm_support_handoff"):
         submit_handoff("service", scenario, summary)
+
+
+def _queue_support_message(prompt_key: str, pending_prompt_key: str) -> None:
+    prompt = st.session_state.get(prompt_key, "").strip()
+    if prompt:
+        st.session_state[pending_prompt_key] = prompt
+    st.session_state[prompt_key] = ""
+
+
+def _products_mentioned_in_answer(
+    answer: str,
+) -> list[dict[str, str]]:
+    normalized_answer = answer.casefold()
+    mentioned_products = []
+
+    for product in products.values():
+        position = normalized_answer.find(product["name"].casefold())
+        if position >= 0:
+            mentioned_products.append((position, product))
+
+    mentioned_products.sort(key=lambda item: item[0])
+    return [product for _, product in mentioned_products]
+
+
+def _confirm_mock_sample_request(address_key: str, result_key: str) -> None:
+    demo_address = st.session_state.get(address_key, "")
+    st.session_state[result_key] = demo_address in MOCK_SAMPLE_ADDRESSES
+    st.session_state[address_key] = ""
 
 
 def submit_handoff(endpoint: str, scenario: str, summary: str) -> None:
@@ -328,4 +556,8 @@ with right:
                 disabled=not handoff_summary,
                 width="stretch",
             ):
-                show_support_dialog(scenario, handoff_summary)
+                show_support_dialog(
+                    scenario,
+                    handoff_summary,
+                    st.session_state.last_answer,
+                )

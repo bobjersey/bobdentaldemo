@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8080"
+    environment:
+      GEMINI_API_KEY: "${GEMINI_API_KEY:?Set GEMINI_API_KEY in PowerShell before running docker compose up}"
