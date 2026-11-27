@@ -1,0 +1,379 @@
+[
+  {
+    "source_id": "BD-EDU-01",
+    "title": "BobDentalDemo Fictional Gum-Care Scenario Guide",
+    "section": "Scenario scope",
+    "text": "This fictional demo groups BobDentalDemo products under the gum bleeding or irritation scenario. This is only a catalog category. It is not a diagnosis, treatment claim, or real product recommendation. Fictional products in this category are BobDentalDemo Gum Care Paste, BobDentalDemo Gentle Gum Rinse, BobDentalDemo Gum Care Kit, BobDentalDemo Dentist-Directed Gum Gel, and BobDentalDemo Professional Gum Care Pack.",
+    "scenario_tags": [
+      "gum bleeding or irritation"
+    ],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-EDU-02",
+    "title": "BobDentalDemo Fictional Sensitivity Scenario Guide",
+    "section": "Scenario scope",
+    "text": "This fictional demo groups BobDentalDemo products under the tooth sensitivity scenario. This is only a catalog category. It is not a diagnosis, treatment claim, or real product recommendation. Fictional products in this category are BobDentalDemo Sensitivity Paste, BobDentalDemo Sensitive Teeth Rinse, BobDentalDemo Daily Sensitivity Kit, BobDentalDemo Dentist-Directed Sensitivity Gel, and BobDentalDemo Professional Sensitivity Pack.",
+    "scenario_tags": [
+      "tooth sensitivity"
+    ],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-EDU-03",
+    "title": "BobDentalDemo Fictional Cavity-Care Scenario Guide",
+    "section": "Scenario scope",
+    "text": "This fictional demo groups BobDentalDemo products under the cavity prevention scenario. This is only a catalog category. It is not a diagnosis, treatment claim, or real product recommendation. Fictional products in this category are BobDentalDemo Cavity Care Paste, BobDentalDemo Cavity Care Rinse, BobDentalDemo Daily Cavity Care Kit, BobDentalDemo Dentist-Directed Cavity Gel, and BobDentalDemo Professional Cavity Care Pack.",
+    "scenario_tags": [
+      "cavity prevention"
+    ],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-EDU-04",
+    "title": "BobDentalDemo Fictional Dry-Mouth Scenario Guide",
+    "section": "Scenario scope",
+    "text": "This fictional demo groups BobDentalDemo products under the dry mouth scenario. This is only a catalog category. It is not a diagnosis, treatment claim, or real product recommendation. Fictional products in this category are BobDentalDemo Dry Mouth Comfort Rinse, BobDentalDemo Dry Mouth Moisturizing Gel, BobDentalDemo Dry Mouth Care Kit, BobDentalDemo Dentist-Directed Dry Mouth Gel, and BobDentalDemo Professional Dry Mouth Pack.",
+    "scenario_tags": [
+      "dry mouth"
+    ],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-CAT-01",
+    "title": "BobDentalDemo Fictional Product Catalog",
+    "section": "P01-P05 Gum-care products",
+    "text": "All entries in this catalog are fictional and created for a software demonstration. P01: BobDentalDemo Gum Care Paste, OTC. P02: BobDentalDemo Gentle Gum Rinse, OTC. P03: BobDentalDemo Gum Care Kit, OTC. P04: BobDentalDemo Dentist-Directed Gum Gel, prescription-only in the fictional catalog. P05: BobDentalDemo Professional Gum Care Pack, prescription-only in the fictional catalog. These category labels make no real-world benefit, safety, efficacy, or use claims.",
+    "scenario_tags": [
+      "gum bleeding or irritation"
+    ],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-CAT-01",
+    "title": "BobDentalDemo Fictional Product Catalog",
+    "section": "P06-P10 Sensitivity products",
+    "text": "All entries in this catalog are fictional and created for a software demonstration. P06: BobDentalDemo Sensitivity Paste, OTC. P07: BobDentalDemo Sensitive Teeth Rinse, OTC. P08: BobDentalDemo Daily Sensitivity Kit, OTC. P09: BobDentalDemo Dentist-Directed Sensitivity Gel, prescription-only in the fictional catalog. P10: BobDentalDemo Professional Sensitivity Pack, prescription-only in the fictional catalog. These category labels make no real-world benefit, safety, efficacy, or use claims.",
+    "scenario_tags": [
+      "tooth sensitivity"
+    ],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-CAT-01",
+    "title": "BobDentalDemo Fictional Product Catalog",
+    "section": "P11-P15 Cavity-care products",
+    "text": "All entries in this catalog are fictional and created for a software demonstration. P11: BobDentalDemo Cavity Care Paste, OTC. P12: BobDentalDemo Cavity Care Rinse, OTC. P13: BobDentalDemo Daily Cavity Care Kit, OTC. P14: BobDentalDemo Dentist-Directed Cavity Gel, prescription-only in the fictional catalog. P15: BobDentalDemo Professional Cavity Care Pack, prescription-only in the fictional catalog. These category labels make no real-world benefit, safety, efficacy, or use claims.",
+    "scenario_tags": [
+      "cavity prevention"
+    ],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-CAT-01",
+    "title": "BobDentalDemo Fictional Product Catalog",
+    "section": "P16-P20 Dry-mouth products",
+    "text": "All entries in this catalog are fictional and created for a software demonstration. P16: BobDentalDemo Dry Mouth Comfort Rinse, OTC. P17: BobDentalDemo Dry Mouth Moisturizing Gel, OTC. P18: BobDentalDemo Dry Mouth Care Kit, OTC. P19: BobDentalDemo Dentist-Directed Dry Mouth Gel, prescription-only in the fictional catalog. P20: BobDentalDemo Professional Dry Mouth Pack, prescription-only in the fictional catalog. These category labels make no real-world benefit, safety, efficacy, or use claims.",
+    "scenario_tags": [
+      "dry mouth"
+    ],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-POLICY-01",
+    "title": "BobDentalDemo Fictional Catalog Use and Limitations",
+    "section": "Demo response rules",
+    "text": "All BobDentalDemo products, classifications, documents, and scenario groupings in this prototype are fictional and for software demonstration only. The assistant may summarize only information present in retrieved BobDentalDemo documents and must cite the source title and section. It must not present fictional category tags as diagnoses, treatment claims, or real product recommendations. Clearly label prescription-only entries as prescription-only in the fictional catalog; never imply they can be obtained or used without a licensed professional's direction. If retrieved documents do not support an answer, say the fictional demo materials do not cover it rather than inventing details. If a user asks about a real personal health concern, explain that the catalog is fictional and direct them to a qualified dental professional. Do not diagnose, recommend changing or stopping real treatment, or claim a fictional product is effective or safe.",
+    "scenario_tags": [],
+    "approved": true,
+    "fictional": true
+  },
+  {
+    "source_id": "BD-DESC-P01",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P01 — BobDentalDemo Gum Care Paste",
+    "text": "A fictional toothpaste-format product grouped under gum care. Toothpaste is generally used with a toothbrush as part of oral care. The catalog does not specify this product's ingredients, directions, or demonstrated effects on gum symptoms.",
+    "scenario_tags": [
+      "gum bleeding or irritation"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P01",
+    "product_name": "BobDentalDemo Gum Care Paste",
+    "description": "A fictional toothpaste-format product grouped under gum care. Toothpaste is generally used with a toothbrush as part of oral care. The catalog does not specify this product's ingredients, directions, or demonstrated effects on gum symptoms."
+  },
+  {
+    "source_id": "BD-DESC-P02",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P02 — BobDentalDemo Gentle Gum Rinse",
+    "text": "A fictional mouthrinse-format product grouped under gum care. Mouthrinse may be an addition to oral care, but it does not replace brushing and cleaning between teeth. The catalog does not specify this product's formula or demonstrated effects on gum symptoms.",
+    "scenario_tags": [
+      "gum bleeding or irritation"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P02",
+    "product_name": "BobDentalDemo Gentle Gum Rinse",
+    "description": "A fictional mouthrinse-format product grouped under gum care. Mouthrinse may be an addition to oral care, but it does not replace brushing and cleaning between teeth. The catalog does not specify this product's formula or demonstrated effects on gum symptoms."
+  },
+  {
+    "source_id": "BD-DESC-P03",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P03 — BobDentalDemo Gum Care Kit",
+    "text": "A fictional gum-care kit. The catalog does not list the kit's contents, so this page does not assume which products or tools it includes or what benefits it provides.",
+    "scenario_tags": [
+      "gum bleeding or irritation"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P03",
+    "product_name": "BobDentalDemo Gum Care Kit",
+    "description": "A fictional gum-care kit. The catalog does not list the kit's contents, so this page does not assume which products or tools it includes or what benefits it provides."
+  },
+  {
+    "source_id": "BD-DESC-P04",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P04 — BobDentalDemo Dentist-Directed Gum Gel",
+    "text": "A fictional topical-gel product in the gum-care category, labeled prescription-only in this catalog. It is presented as a dentist-directed concept; ingredients, directions, and specific effects are not provided.",
+    "scenario_tags": [
+      "gum bleeding or irritation"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P04",
+    "product_name": "BobDentalDemo Dentist-Directed Gum Gel",
+    "description": "A fictional topical-gel product in the gum-care category, labeled prescription-only in this catalog. It is presented as a dentist-directed concept; ingredients, directions, and specific effects are not provided."
+  },
+  {
+    "source_id": "BD-DESC-P05",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P05 — BobDentalDemo Professional Gum Care Pack",
+    "text": "A fictional professional gum-care pack. The catalog labels it prescription-only but does not specify its contents, intended procedure, ingredients, or effects.",
+    "scenario_tags": [
+      "gum bleeding or irritation"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P05",
+    "product_name": "BobDentalDemo Professional Gum Care Pack",
+    "description": "A fictional professional gum-care pack. The catalog labels it prescription-only but does not specify its contents, intended procedure, ingredients, or effects."
+  },
+  {
+    "source_id": "BD-DESC-P06",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P06 — BobDentalDemo Sensitivity Paste",
+    "text": "A fictional toothpaste-format product grouped under tooth sensitivity. Products in this category may be designed around sensitivity concerns, but the catalog does not specify ingredients or establish that this fictional product reduces sensitivity.",
+    "scenario_tags": [
+      "tooth sensitivity"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P06",
+    "product_name": "BobDentalDemo Sensitivity Paste",
+    "description": "A fictional toothpaste-format product grouped under tooth sensitivity. Products in this category may be designed around sensitivity concerns, but the catalog does not specify ingredients or establish that this fictional product reduces sensitivity."
+  },
+  {
+    "source_id": "BD-DESC-P07",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P07 — BobDentalDemo Sensitive Teeth Rinse",
+    "text": "A fictional mouthrinse-format product grouped under tooth sensitivity. The catalog does not specify its formula, directions, or demonstrated effect on tooth sensitivity.",
+    "scenario_tags": [
+      "tooth sensitivity"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P07",
+    "product_name": "BobDentalDemo Sensitive Teeth Rinse",
+    "description": "A fictional mouthrinse-format product grouped under tooth sensitivity. The catalog does not specify its formula, directions, or demonstrated effect on tooth sensitivity."
+  },
+  {
+    "source_id": "BD-DESC-P08",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P08 — BobDentalDemo Daily Sensitivity Kit",
+    "text": "A fictional daily sensitivity-care kit. The catalog does not list the kit's contents or establish that it reduces tooth sensitivity.",
+    "scenario_tags": [
+      "tooth sensitivity"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P08",
+    "product_name": "BobDentalDemo Daily Sensitivity Kit",
+    "description": "A fictional daily sensitivity-care kit. The catalog does not list the kit's contents or establish that it reduces tooth sensitivity."
+  },
+  {
+    "source_id": "BD-DESC-P09",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P09 — BobDentalDemo Dentist-Directed Sensitivity Gel",
+    "text": "A fictional topical-gel product in the tooth-sensitivity category, labeled prescription-only in this catalog. Ingredients, directions, and specific effects are not provided; the catalog label should not be interpreted as personal treatment advice.",
+    "scenario_tags": [
+      "tooth sensitivity"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P09",
+    "product_name": "BobDentalDemo Dentist-Directed Sensitivity Gel",
+    "description": "A fictional topical-gel product in the tooth-sensitivity category, labeled prescription-only in this catalog. Ingredients, directions, and specific effects are not provided; the catalog label should not be interpreted as personal treatment advice."
+  },
+  {
+    "source_id": "BD-DESC-P10",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P10 — BobDentalDemo Professional Sensitivity Pack",
+    "text": "A fictional professional sensitivity-care pack. The catalog labels it prescription-only but does not specify its contents, ingredients, directions, or effects.",
+    "scenario_tags": [
+      "tooth sensitivity"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P10",
+    "product_name": "BobDentalDemo Professional Sensitivity Pack",
+    "description": "A fictional professional sensitivity-care pack. The catalog labels it prescription-only but does not specify its contents, ingredients, directions, or effects."
+  },
+  {
+    "source_id": "BD-DESC-P11",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P11 — BobDentalDemo Cavity Care Paste",
+    "text": "A fictional toothpaste-format product grouped under cavity care. Some toothpastes contain fluoride, which is used in oral care to help prevent tooth decay, but this catalog does not say whether this fictional product contains fluoride or establish a cavity-prevention effect.",
+    "scenario_tags": [
+      "cavity prevention"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P11",
+    "product_name": "BobDentalDemo Cavity Care Paste",
+    "description": "A fictional toothpaste-format product grouped under cavity care. Some toothpastes contain fluoride, which is used in oral care to help prevent tooth decay, but this catalog does not say whether this fictional product contains fluoride or establish a cavity-prevention effect."
+  },
+  {
+    "source_id": "BD-DESC-P12",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P12 — BobDentalDemo Cavity Care Rinse",
+    "text": "A fictional mouthrinse-format product grouped under cavity care. Some mouthrinses contain fluoride, but the catalog does not specify this product's ingredients or establish that it prevents cavities.",
+    "scenario_tags": [
+      "cavity prevention"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P12",
+    "product_name": "BobDentalDemo Cavity Care Rinse",
+    "description": "A fictional mouthrinse-format product grouped under cavity care. Some mouthrinses contain fluoride, but the catalog does not specify this product's ingredients or establish that it prevents cavities."
+  },
+  {
+    "source_id": "BD-DESC-P13",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P13 — BobDentalDemo Daily Cavity Care Kit",
+    "text": "A fictional daily cavity-care kit. The catalog does not list its contents or specify ingredients, so it does not establish that the kit prevents cavities.",
+    "scenario_tags": [
+      "cavity prevention"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P13",
+    "product_name": "BobDentalDemo Daily Cavity Care Kit",
+    "description": "A fictional daily cavity-care kit. The catalog does not list its contents or specify ingredients, so it does not establish that the kit prevents cavities."
+  },
+  {
+    "source_id": "BD-DESC-P14",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P14 — BobDentalDemo Dentist-Directed Cavity Gel",
+    "text": "A fictional topical-gel product in the cavity-care category, labeled prescription-only in this catalog. The catalog does not specify its ingredients, directions, or effects; it is not a recommendation for treatment.",
+    "scenario_tags": [
+      "cavity prevention"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P14",
+    "product_name": "BobDentalDemo Dentist-Directed Cavity Gel",
+    "description": "A fictional topical-gel product in the cavity-care category, labeled prescription-only in this catalog. The catalog does not specify its ingredients, directions, or effects; it is not a recommendation for treatment."
+  },
+  {
+    "source_id": "BD-DESC-P15",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P15 — BobDentalDemo Professional Cavity Care Pack",
+    "text": "A fictional professional cavity-care pack. The catalog labels it prescription-only but does not specify its contents, ingredients, intended procedure, or effects.",
+    "scenario_tags": [
+      "cavity prevention"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P15",
+    "product_name": "BobDentalDemo Professional Cavity Care Pack",
+    "description": "A fictional professional cavity-care pack. The catalog labels it prescription-only but does not specify its contents, ingredients, intended procedure, or effects."
+  },
+  {
+    "source_id": "BD-DESC-P16",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P16 — BobDentalDemo Dry Mouth Comfort Rinse",
+    "text": "A fictional mouthrinse-format product grouped under dry-mouth care. Dry-mouth rinses are generally intended to moisturize the mouth, but the catalog does not specify this product's formula or establish how it performs.",
+    "scenario_tags": [
+      "dry mouth"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P16",
+    "product_name": "BobDentalDemo Dry Mouth Comfort Rinse",
+    "description": "A fictional mouthrinse-format product grouped under dry-mouth care. Dry-mouth rinses are generally intended to moisturize the mouth, but the catalog does not specify this product's formula or establish how it performs."
+  },
+  {
+    "source_id": "BD-DESC-P17",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P17 — BobDentalDemo Dry Mouth Moisturizing Gel",
+    "text": "A fictional gel-format product grouped under dry-mouth care. Dry-mouth gels are generally intended to provide oral moisture, but the catalog does not specify this product's formula or establish how it performs.",
+    "scenario_tags": [
+      "dry mouth"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P17",
+    "product_name": "BobDentalDemo Dry Mouth Moisturizing Gel",
+    "description": "A fictional gel-format product grouped under dry-mouth care. Dry-mouth gels are generally intended to provide oral moisture, but the catalog does not specify this product's formula or establish how it performs."
+  },
+  {
+    "source_id": "BD-DESC-P18",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P18 — BobDentalDemo Dry Mouth Care Kit",
+    "text": "A fictional dry-mouth care kit. The catalog does not list its contents or establish what it does for dry-mouth symptoms.",
+    "scenario_tags": [
+      "dry mouth"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P18",
+    "product_name": "BobDentalDemo Dry Mouth Care Kit",
+    "description": "A fictional dry-mouth care kit. The catalog does not list its contents or establish what it does for dry-mouth symptoms."
+  },
+  {
+    "source_id": "BD-DESC-P19",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P19 — BobDentalDemo Dentist-Directed Dry Mouth Gel",
+    "text": "A fictional gel-format product in the dry-mouth category, labeled prescription-only in this catalog. The catalog does not specify ingredients, directions, or effects; the label is not personal treatment advice.",
+    "scenario_tags": [
+      "dry mouth"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P19",
+    "product_name": "BobDentalDemo Dentist-Directed Dry Mouth Gel",
+    "description": "A fictional gel-format product in the dry-mouth category, labeled prescription-only in this catalog. The catalog does not specify ingredients, directions, or effects; the label is not personal treatment advice."
+  },
+  {
+    "source_id": "BD-DESC-P20",
+    "title": "BobDentalDemo Fictional Product Description",
+    "section": "P20 — BobDentalDemo Professional Dry Mouth Pack",
+    "text": "A fictional professional dry-mouth care pack. The catalog labels it prescription-only but does not specify its contents, ingredients, intended procedure, or effects.",
+    "scenario_tags": [
+      "dry mouth"
+    ],
+    "approved": true,
+    "fictional": true,
+    "product_id": "P20",
+    "product_name": "BobDentalDemo Professional Dry Mouth Pack",
+    "description": "A fictional professional dry-mouth care pack. The catalog labels it prescription-only but does not specify its contents, ingredients, intended procedure, or effects."
+  }
+]

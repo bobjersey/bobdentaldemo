@@ -1,0 +1,7 @@
+google-genai
+streamlit
+fastapi[standard]
+uvicorn
+requests
+Pillow
+google-auth
